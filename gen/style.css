@@ -1,0 +1,8 @@
+:root{
+/* Elden Ring Nightreign. Variable contract: see base.css */
+--bg:#141210;--panel:#1d1a16;--panel2:#26221c;--line:#3b342a;--fg:#ece4d6;--muted:#a89c88;
+--accent:#d9b25f;--accent2:#8fa8d9;--link:#e6c987;--good:#9fd67a;--bad:#e0675a;
+--header-bg:#0f0d0bee;--code-bg:#110f0d;--code-inline:#2e2921;--inset:#110f0d;--row-hover:#2a251e;
+--btn-bg:#3a2e17;--btn-hover:#4d3d1f;--btn-line:#9c7c3a;--on-bg:#43361b;--focus:#d9b25f;--shadow:#000a}
+.welcome .soon{display:inline-block;margin:.2rem 0 1rem;padding:.2rem .7rem;border:1px solid var(--accent);border-radius:var(--r-pill);color:var(--accent)}
+.notfound{text-align:center}
