@@ -3,8 +3,9 @@
 <plist version="1.0"><dict>
 <key>Label</key><string>com.blaise.nightreign-wiki.serve</string>
 <key>ProgramArguments</key><array>
-<string>/opt/homebrew/bin/python3</string><string>/Users/blaise/nightreign-wiki/serve.py</string><string>8754</string><string>/Users/blaise/nightreign-wiki/build/site</string>
+<string>/Users/blaise/nightreign-wiki/packages/wiki-serve/target/release/wiki-serve</string><string>8754</string><string>/Users/blaise/nightreign-wiki/build/site</string>
 </array>
+<key>WorkingDirectory</key><string>/Users/blaise/nightreign-wiki</string>
 <key>RunAtLoad</key><true/><key>KeepAlive</key><true/>
 <key>StandardErrorPath</key><string>/Users/blaise/nightreign-wiki/logs/serve.log</string>
 </dict></plist>
