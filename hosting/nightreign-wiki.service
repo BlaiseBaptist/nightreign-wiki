@@ -1,0 +1,13 @@
+[Unit]
+Description=Elden Ring Nightreign wiki server
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/nightreign-wiki
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/nightreign-wiki/packages/wiki-serve/target/release/wiki-serve 8754 %h/nightreign-wiki/build/site
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

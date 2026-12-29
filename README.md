@@ -28,13 +28,13 @@ packages/wiki-serve/target/release/wiki-serve 8000   # serve build/site on http:
   non-loopback host or `--dev` adds the dev theme in `hosting/dev-theme.css`;
   `--prod` turns it off. The default port is in `hosting/serve.conf`.
 - Live site: <https://nightreign.tail2b35ba.ts.net>. The wiki is its own userspace
-  Tailscale node (`hosting/com.blaise.tailscaled-nightreign.plist`, state in
+  Tailscale node (`wiki-tailscaled@nightreign.service` on war, from mindustry-wiki, state in
   `~/.local/state/ts-nightreign`) whose Funnel points straight at the server on 8754
-  (`hosting/com.blaise.nightreign-wiki.serve.plist`). Log the node in with
+  (`hosting/nightreign-wiki.service`). Log the node in with
   `~/factorio-wiki/hosting/join-tailnet.sh nightreign 8754`.
-- `hosting/com.blaise.nightreign-wiki.build.plist` rebuilds the site nightly at 06:57.
+- `hosting/nightreign-wiki-build.timer` rebuilds the site nightly at 06:57.
 - Deploy: `./deploy.sh` fast-forwards to `origin/main`, runs `build.sh`, installs or restarts
-  the `com.blaise.nightreign-wiki.serve` launchd job and checks that it answers.
+  the `nightreign-wiki.service` systemd user unit on war and checks that it answers.
 
 Elden Ring Nightreign is © FromSoftware and Bandai Namco; this site is not affiliated with them.
 
